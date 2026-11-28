@@ -1,0 +1,372 @@
+{
+  "common": {
+    "siteName": "VERDAPACK",
+    "brandName": "VERDAPACK",
+    "socialLinks": {
+      "facebook": "https://facebook.com",
+      "instagram": "https://instagram.com",
+      "twitter": "https://twitter.com",
+      "pinterest": "https://pinterest.com"
+    }
+  },
+  "categories": {
+    "Packaging": {
+      "templateComponents": {
+        "template-1": {
+          "shared": {
+            "Header": "PackagingHeader1",
+            "Footer": "PackagingFooter1"
+          },
+          "pages": {
+            "home": {
+              "components": [
+                { "key": "HeroSection", "component": "PackagingHero1" },
+                { "key": "About", "component": "PackagingAbout1" },
+                { "key": "SolutionsSection", "component": "PackagingSolutions1" },
+                { "key": "CatalogCarousel", "component": "PackagingCatalog1" },
+                { "key": "IndustriesSection", "component": "PackagingIndustries1" },
+                { "key": "TestimonialsPage", "component": "PackagingTestimonialsPage1" },
+                { "key": "ContactPage", "component": "PackagingContact1" }
+              ]
+            }
+          }
+        }
+      },
+      "sections": {
+        "Header": {
+          "variants": {
+            "PackagingHeader1": {
+              "logo": "/logo.png",
+              "logoAlt": "VERDAPACK Eco Paper & Packaging Logo",
+              "navLinks": [
+                { "title": "Home", "path": "#home" },
+                { "title": "About Us", "path": "#about" },
+                { "title": "Solutions", "path": "#solutions" },
+                { "title": "Catalog", "path": "#catalog" },
+                { "title": "Industries", "path": "#industries" },
+                { "title": "Testimonials", "path": "#reviews" }
+              ],
+              "ctaButton": {
+                "text": "Contact us",
+                "path": "#contact"
+              }
+            }
+          }
+        },
+        "HeroSection": {
+          "variants": {
+            "PackagingHero1": {
+              "badge": "Paper & Packaging Solutions",
+              "titleMain": "Sustainable Packaging That Elevates",
+              "titleHighlight": "Your Brand",
+              "description": "High-quality, eco-friendly paper and packaging solutions designed for protection, presentation and a more sustainable future.",
+              "primaryCta": {
+                "label": "Explore Products",
+                "href": "#products"
+              },
+              "secondaryCta": {
+                "label": "Request sample kit",
+                "href": "#contact"
+              },
+              "mainImage": "/herooo.jpg",
+              "mainImageAlt": "Sustainable paper and packaging products"
+            }
+          }
+        },
+        "About": {
+          "variants": {
+            "PackagingAbout1": {
+              "badge": "About us",
+              "title": "Precision paper engineering",
+              "titleHighlight": "with zero plastic compromise",
+              "description": "We help D2C brands, exporters, and manufacturers replace single-use plastics with high-strength kraft board, honeycomb wraps, and custom die-cut boxes.",
+              "image": "/eco1.webp",
+              "imageAlt": "Paper and packaging production at our facility",
+              "features": [
+                { "icon": "Package", "label": "Premium quality" },
+                { "icon": "ShieldCheck", "label": "Reliable & durable" },
+                { "icon": "Leaf", "label": "Sustainable & eco-friendly" },
+                { "icon": "Settings", "label": "Advanced manufacturing" },
+                { "icon": "Layers", "label": "Custom packaging" },
+                { "icon": "Users", "label": "Customer-focused service" }
+              ],
+              "stats": [
+                { "to": 100, "suffix": "%", "label": "Recyclable fibers" },
+                { "to": 45, "suffix": "+", "label": "Custom box styles" },
+                { "to": 72, "suffix": "h", "label": "Sample turnaround" }
+              ]
+            }
+          }
+        },
+        "SolutionsSection": {
+          "variants": {
+            "PackagingSolutions1": {
+              "badge": "Our services",
+              "titleMain": "We provide various",
+              "titleHighlight": "kinds of packaging",
+              "description": "We offer a wide range of paper and packaging solutions designed to protect, present and add value to your products.",
+              "ctaText": "Explore catalog",
+              "ctaHref": "#catalog",
+              "items": [
+                {
+                  "id": "food",
+                  "title": "Food Packaging",
+                  "detail": "Grease-resistant boxes, cups & carry bags",
+                  "icon": "UtensilsCrossed",
+                  "image": "/ecos1.webp"
+                },
+                {
+                  "id": "retail",
+                  "title": "Retail Packaging",
+                  "detail": "Self-locking mailers & rigid presentation cartons",
+                  "icon": "ShoppingBag",
+                  "image": "/ecos2.webp"
+                },
+                {
+                  "id": "corrugated",
+                  "title": "Corrugated Packaging",
+                  "detail": "3, 5 and 7-ply heavy-duty shipping boxes",
+                  "icon": "PackageOpen",
+                  "image": "/ecos2.webp"
+                },
+                {
+                  "id": "custom",
+                  "title": "Custom Packaging",
+                  "detail": "Die-cut boxes printed with your brand",
+                  "icon": "Gift",
+                  "image": "/ecos3.webp"
+                },
+                {
+                  "id": "protective",
+                  "title": "Protective Packaging",
+                  "detail": "Honeycomb wraps & fluted kraft rolls",
+                  "icon": "ShieldCheck",
+                  "image": "/herooo.jpg"
+                },
+                {
+                  "id": "sustainable",
+                  "title": "Sustainable Packaging",
+                  "detail": "Biodegradable, FSC-certified paper",
+                  "icon": "Leaf",
+                  "image": "/eco1.webp"
+                }
+              ]
+            }
+          }
+        },
+        "CatalogCarousel": {
+          "variants": {
+            "PackagingCatalog1": {
+              "badge": "Our products",
+              "titleMain": "Our paper &",
+              "titleHighlight": "packaging products",
+              "description": "A wide range of high-quality, durable and eco-friendly packaging solutions for diverse industry needs.",
+              "ctaText": "Request sample kit",
+              "ctaHref": "#contact",
+              "items": [
+                {
+                  "id": "prd-1",
+                  "name": "Corrugated Boxes",
+                  "detail": "3-ply E-flute, 300 GSM kraft, tear-strip ready",
+                  "imageUrl": "/ecos2.webp"
+                },
+                {
+                  "id": "prd-2",
+                  "name": "Paper Bags",
+                  "detail": "Reinforced twisted handles, matte or natural finish",
+                  "imageUrl": "/paperbag.webp"
+                },
+                {
+                  "id": "prd-3",
+                  "name": "Food Packaging",
+                  "detail": "Grease-resistant coating, vented lid options",
+                  "imageUrl": "/ecos3.webp"
+                },
+                {
+                  "id": "prd-4",
+                  "name": "Packaging Papers & Rolls",
+                  "detail": "Honeycomb wrap and fluted kraft rolls",
+                  "imageUrl": "eco1.webp"
+                },
+                {
+                  "id": "prd-5",
+                  "name": "Custom Packaging",
+                  "detail": "Rigid cartons and die-cut boxes with your branding",
+                  "imageUrl": "/ecos3.webp"
+                }
+              ]
+            }
+          }
+        },
+        "IndustriesSection": {
+          "variants": {
+            "PackagingIndustries1": {
+              "badge": "Industries we serve",
+              "titleMain": "Packaging solutions for",
+              "titleHighlight": "diverse industries",
+              "description": "We deliver reliable, sustainable and customized paper & packaging solutions for a wide range of industries.",
+              "items": [
+                {
+                  "id": "ind-1",
+                  "name": "Food & Beverage",
+                  "image": "/herooo.jpg"
+                },
+                {
+                  "id": "ind-2",
+                  "name": "Retail & E-commerce",
+                  "image": "/eco1.webp"
+                },
+                {
+                  "id": "ind-3",
+                  "name": "Pharmaceutical",
+                  "image": "/ecos2.webp"
+                },
+                {
+                  "id": "ind-4",
+                  "name": "Cosmetics & Personal Care",
+                  "image": "/ecos3.webp"
+                },
+                {
+                  "id": "ind-5",
+                  "name": "Electronics & Appliances",
+                  "image": "/ecos1.webp"
+                },
+                {
+                  "id": "ind-6",
+                  "name": "Textile & Apparel",
+                  "image": "/ecos3.webp"
+                },
+                {
+                  "id": "ind-7",
+                  "name": "Industrial & Automotive",
+                  "image": "/paperbag.webp"
+                },
+                {
+                  "id": "ind-8",
+                  "name": "FMCG & Consumer Goods",
+                  "image": "/eco1.webp"
+                }
+              ]
+            }
+          }
+        },
+        "TestimonialsPage": {
+          "variants": {
+            "PackagingTestimonialsPage1": {
+              "badge": "Client testimonials",
+              "titleMain": "Trusted by",
+              "titleHighlight": "operations & brand teams",
+              "description": "Real feedback from operations leads, founders, and procurement teams switching to sustainable paper packaging.",
+              "items": [
+                {
+                  "id": 1,
+                  "rating": 5,
+                  "quote": "Switching our shipping cartons to Verdapack cut our transit damage while aligning our packaging with our sustainability goals.",
+                  "name": "Ananya Sharma",
+                  "location": "Supply Chain Lead • Kora Botanicals"
+                },
+                {
+                  "id": 2,
+                  "rating": 5,
+                  "quote": "Consistent board strength, sharp printing, and dependable batch delivery across every seasonal campaign.",
+                  "name": "Rohan Malhotra",
+                  "location": "Founder • Roast & Crumb Co."
+                },
+                {
+                  "id": 3,
+                  "rating": 5,
+                  "quote": "Their custom mailer boxes and honeycomb wraps upgraded our unboxing experience without adding plastic waste.",
+                  "name": "Meera Nair",
+                  "location": "Head of Operations • Aarogya Naturals"
+                },
+                {
+                  "id": 4,
+                  "rating": 5,
+                  "quote": "Fast sampling, accurate GSM specs, and smooth bulk dispatch even during peak festive demand.",
+                  "name": "Vikramaditya Rao",
+                  "location": "Procurement Manager • Deccan Craft Foods"
+                }
+              ]
+            }
+          }
+        },
+        "ContactPage": {
+          "variants": {
+            "PackagingContact1": {
+              "badge": "Contact us",
+              "titleMain": "Get in",
+              "titleHighlight": "touch",
+              "description": "Have a question, requirement or a custom packaging need? We’re here to help. Reach out to our team and we’ll get back to you shortly.",
+              "info": [
+                {
+                  "type": "phone",
+                  "title": "Call us",
+                  "value": "+1 000 000 000",
+                  "href": "tel:+1000000000"
+                },
+                {
+                  "type": "email",
+                  "title": "Email us",
+                  "value": "hello@xyz.com",
+                  "href": "mailto:hello@xyz.com"
+                },
+                {
+                  "type": "address",
+                  "title": "Our address",
+                  "value": "742 Evergreen Terrace, Springfield, OR 97477, USA"
+                }
+              ],
+              "form": {
+                "titleMain": "Send us a",
+                "titleHighlight": "message",
+                "namePlaceholder": "Your name *",
+                "emailPlaceholder": "Your email *",
+                "phonePlaceholder": "Phone number",
+                "companyPlaceholder": "Company name",
+                "messagePlaceholder": "Your message *",
+                "submitButtonText": "Send message",
+                "thankYouTitle": "Thank You",
+                "thankYouDescriptionPrefix": "Your message has been submitted successfully. Our packaging team will reach out to you shortly. For direct queries, write to ",
+                "thankYouDescriptionSuffix": ".",
+                "sendAnotherButtonText": "Send another message"
+              }
+            }
+          }
+        },
+        "Footer": {
+          "variants": {
+            "PackagingFooter1": {
+              "logo": "/logo-white.webp",
+              "logoAlt": "VERDAPACK White Eco Paper & Packaging Logo",
+              "about": "Sustainable corrugated cartons, kraft mailers, and food-grade paper packaging engineered for modern brands.",
+              "address": "742 Evergreen Terrace, Springfield, OR 97477, USA",
+              "phone": "+1 000 000 000",
+              "email": "hello@xyz.com",
+             "columns": [
+  {
+    "title": "Company",
+    "links": [
+      { "label": "Home", "href": "#home" },
+      { "label": "About Us", "href": "#about" },
+      { "label": "Industries", "href": "#industries" },
+      { "label": "Testimonials", "href": "#reviews" }
+    ]
+  },
+  {
+    "title": "Packaging",
+    "links": [
+      { "label": "Our Services", "href": "#solutions" },
+      { "label": "Our Product", "href": "#catalog" },
+      { "label": "Contact Us", "href": "#contact" }
+    ]
+  }
+],
+              "backToTopText": "Back to top",
+              "copyright": "© 2026 VERDAPACK. All rights reserved. Powered By Lestow."
+            }
+          }
+        }
+      }
+    }
+  }
+}
