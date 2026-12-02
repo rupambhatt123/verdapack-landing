@@ -28,10 +28,9 @@ export const CatalogCarousel2: React.FC<CatalogCarousel2Props> = ({ data }) => {
 
   return (
     <section
-      id="catalog"
-      className="relative isolate overflow-hidden bg-gradient-to-b from-[#FAFCF8] via-[#F1F7EE] to-[#E3EFDF] py-10 sm:py-14 lg:py-16"
+      id="products"
+      className="relative isolate scroll-mt-24 overflow-hidden bg-gradient-to-b from-[#FAFCF8] via-[#F1F7EE] to-[#E3EFDF] py-10 sm:py-14 lg:py-16"
     >
-      {/* Background */}
       <div
         aria-hidden="true"
         className="absolute inset-0 -z-10 pointer-events-none"
@@ -66,7 +65,6 @@ export const CatalogCarousel2: React.FC<CatalogCarousel2Props> = ({ data }) => {
       </div>
 
       <div className="max-w-7xl mx-auto px-3.5 sm:px-6 lg:px-8 space-y-7 sm:space-y-9">
-        {/* Centered heading */}
         <motion.div
           initial={{ opacity: 0, y: 18 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -92,7 +90,6 @@ export const CatalogCarousel2: React.FC<CatalogCarousel2Props> = ({ data }) => {
           </p>
         </motion.div>
 
-        {/* Phone View: Single Card Front + Prev/Next Arrows */}
         <div className="sm:hidden space-y-3.5">
           <div className="mx-auto max-w-xs">
             <AnimatePresence mode="wait">
@@ -174,7 +171,6 @@ export const CatalogCarousel2: React.FC<CatalogCarousel2Props> = ({ data }) => {
           </div>
         </div>
 
-        {/* Tablet & Desktop View: Compact Cards Row */}
         <div className="hidden sm:flex flex-wrap justify-center gap-4 lg:gap-5">
           {data.items.map((product, idx) => (
             <motion.article
@@ -207,7 +203,6 @@ export const CatalogCarousel2: React.FC<CatalogCarousel2Props> = ({ data }) => {
           ))}
         </div>
 
-        {/* CTA */}
         <div className="flex justify-center pt-0.5">
           <a
             href={data.ctaHref}
@@ -224,4 +219,3 @@ export const CatalogCarousel2: React.FC<CatalogCarousel2Props> = ({ data }) => {
     </section>
   );
 };
-

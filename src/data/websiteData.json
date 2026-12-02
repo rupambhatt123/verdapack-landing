@@ -41,10 +41,10 @@
               "navLinks": [
                 { "title": "Home", "path": "#home" },
                 { "title": "About Us", "path": "#about" },
-                { "title": "Solutions", "path": "#solutions" },
-                { "title": "Catalog", "path": "#catalog" },
+                { "title": "Our Services", "path": "#services" },
+                { "title": "Our Products", "path": "#products" },
                 { "title": "Industries", "path": "#industries" },
-                { "title": "Testimonials", "path": "#reviews" }
+                { "title": "Testimonials", "path": "#testimonials" }
               ],
               "ctaButton": {
                 "text": "Contact us",
@@ -105,8 +105,8 @@
               "titleMain": "We provide various",
               "titleHighlight": "kinds of packaging",
               "description": "We offer a wide range of paper and packaging solutions designed to protect, present and add value to your products.",
-              "ctaText": "Explore catalog",
-              "ctaHref": "#catalog",
+              "ctaText": "Explore products",
+              "ctaHref": "#products",
               "items": [
                 {
                   "id": "food",
@@ -186,7 +186,7 @@
                   "id": "prd-4",
                   "name": "Packaging Papers & Rolls",
                   "detail": "Honeycomb wrap and fluted kraft rolls",
-                  "imageUrl": "eco1.webp"
+                  "imageUrl": "/eco1.webp"
                 },
                 {
                   "id": "prd-5",
@@ -342,25 +342,25 @@
               "address": "742 Evergreen Terrace, Springfield, OR 97477, USA",
               "phone": "+1 000 000 000",
               "email": "hello@xyz.com",
-             "columns": [
-  {
-    "title": "Company",
-    "links": [
-      { "label": "Home", "href": "#home" },
-      { "label": "About Us", "href": "#about" },
-      { "label": "Industries", "href": "#industries" },
-      { "label": "Testimonials", "href": "#reviews" }
-    ]
-  },
-  {
-    "title": "Packaging",
-    "links": [
-      { "label": "Our Services", "href": "#solutions" },
-      { "label": "Our Product", "href": "#catalog" },
-      { "label": "Contact Us", "href": "#contact" }
-    ]
-  }
-],
+              "columns": [
+                {
+                  "title": "Company",
+                  "links": [
+                    { "label": "Home", "href": "#home" },
+                    { "label": "About Us", "href": "#about" },
+                    { "label": "Industries", "href": "#industries" },
+                    { "label": "Testimonials", "href": "#testimonials" }
+                  ]
+                },
+                {
+                  "title": "Packaging",
+                  "links": [
+                    { "label": "Our Services", "href": "#services" },
+                    { "label": "Our Products", "href": "#products" },
+                    { "label": "Contact Us", "href": "#contact" }
+                  ]
+                }
+              ],
               "backToTopText": "Back to top",
               "copyright": "© 2026 VERDAPACK. All rights reserved. Powered By Lestow."
             }

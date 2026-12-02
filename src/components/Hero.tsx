@@ -15,15 +15,40 @@ const fadeMask =
 export const Hero: React.FC<HeroProps> = ({ data }) => {
   const reduce = useReducedMotion() ?? false;
 
+  const handlePrimaryClick = (e: React.MouseEvent<HTMLAnchorElement>) => {
+    const rawHref = data.primaryCta?.href?.trim();
+    if (!rawHref) return;
+
+    const hashIndex = rawHref.indexOf("#");
+    if (hashIndex !== -1) {
+      e.preventDefault();
+      const targetId = rawHref.slice(hashIndex + 1);
+      const targetEl =
+        document.getElementById(targetId) ||
+        document.querySelector(`[data-section="${targetId}"]`);
+
+      if (targetEl) {
+        targetEl.scrollIntoView({
+          behavior: reduce ? "auto" : "smooth",
+          block: "start",
+        });
+      }
+      window.location.hash = targetId;
+      return;
+    }
+
+    e.preventDefault();
+    window.location.assign(rawHref);
+  };
+
   return (
     <section
       id="home"
       className="relative isolate overflow-hidden bg-gradient-to-br from-[#FAFCF8] via-[#F1F7EE] to-[#E3EFDF] min-h-[560px] sm:min-h-[640px] lg:min-h-[720px] flex items-center"
     >
-      {/* Photo background (right side, fades into the left) */}
       <div
         aria-hidden="true"
-        className="absolute inset-y-0 right-0 -z-10 w-full lg:w-[68%] opacity-30 lg:opacity-100"
+        className="absolute inset-y-0 right-0 -z-10 pointer-events-none w-full lg:w-[68%] opacity-30 lg:opacity-100"
         style={{ maskImage: fadeMask, WebkitMaskImage: fadeMask }}
       >
         <motion.img
@@ -36,7 +61,6 @@ export const Hero: React.FC<HeroProps> = ({ data }) => {
         <div className="absolute inset-0 bg-emerald-900/10 mix-blend-multiply" />
       </div>
 
-      {/* Decorative background */}
       <div
         aria-hidden="true"
         className="absolute inset-0 -z-10 pointer-events-none"
@@ -92,8 +116,7 @@ export const Hero: React.FC<HeroProps> = ({ data }) => {
         </motion.svg>
       </div>
 
-      {/* Content */}
-      <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 lg:py-28">
+      <div className="relative z-20 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 lg:py-28">
         <motion.div
           initial={{ opacity: 0, y: 24 }}
           animate={{ opacity: 1, y: 0 }}
@@ -120,10 +143,11 @@ export const Hero: React.FC<HeroProps> = ({ data }) => {
             </p>
           </div>
 
-          <div className="flex flex-wrap items-center gap-4 pt-2">
+          <div className="relative z-30 flex flex-wrap items-center gap-4 pt-2">
             <a
               href={data.primaryCta.href}
-              className="group inline-flex items-center gap-2 rounded-lg bg-emerald-900 px-7 py-3.5 sm:px-8 sm:py-4 text-sm sm:text-base font-semibold text-white shadow-lg shadow-emerald-900/20 transition-all hover:bg-emerald-800 focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600 focus-visible:ring-offset-2"
+              onClick={handlePrimaryClick}
+              className="group relative z-30 pointer-events-auto inline-flex items-center gap-2 rounded-lg bg-emerald-900 px-7 py-3.5 sm:px-8 sm:py-4 text-sm sm:text-base font-semibold text-white shadow-lg shadow-emerald-900/20 transition-all hover:bg-emerald-800 focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600 focus-visible:ring-offset-2"
             >
               {data.primaryCta.label}
               <ArrowRight
@@ -133,7 +157,7 @@ export const Hero: React.FC<HeroProps> = ({ data }) => {
             </a>
             <a
               href={data.secondaryCta.href}
-              className="inline-flex items-center justify-center rounded-lg border border-emerald-900/30 bg-white/75 px-7 py-3.5 sm:px-8 sm:py-4 text-sm sm:text-base font-semibold text-emerald-900 backdrop-blur transition-all hover:border-emerald-900 hover:bg-white focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600 focus-visible:ring-offset-2"
+              className="relative z-30 pointer-events-auto inline-flex items-center justify-center rounded-lg border border-emerald-900/30 bg-white/75 px-7 py-3.5 sm:px-8 sm:py-4 text-sm sm:text-base font-semibold text-emerald-900 backdrop-blur transition-all hover:border-emerald-900 hover:bg-white focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600 focus-visible:ring-offset-2"
             >
               {data.secondaryCta.label}
             </a>

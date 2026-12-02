@@ -43,10 +43,9 @@ export const TestimonialsSection2: React.FC<TestimonialsSection2Props> = ({
 
   return (
     <section
-      id="reviews"
-      className="relative isolate overflow-hidden bg-gradient-to-b from-[#FAFCF8] via-[#F1F7EE] to-[#E3EFDF] py-10 sm:py-14 lg:py-16"
+      id="testimonials"
+      className="relative isolate scroll-mt-24 overflow-hidden bg-gradient-to-b from-[#FAFCF8] via-[#F1F7EE] to-[#E3EFDF] py-10 sm:py-14 lg:py-16"
     >
-      {/* Background */}
       <div
         aria-hidden="true"
         className="absolute inset-0 -z-10 pointer-events-none"
@@ -81,7 +80,6 @@ export const TestimonialsSection2: React.FC<TestimonialsSection2Props> = ({
       </div>
 
       <div className="max-w-7xl mx-auto px-3.5 sm:px-6 lg:px-8 space-y-7 sm:space-y-9">
-        {/* Heading + Desktop Arrow Controls */}
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
           <motion.div
             initial={{ opacity: 0, y: 18 }}
@@ -105,7 +103,6 @@ export const TestimonialsSection2: React.FC<TestimonialsSection2Props> = ({
             <p className="text-sm text-stone-600">{data.description}</p>
           </motion.div>
 
-          {/* Desktop / Tablet Arrows */}
           <div className="hidden md:flex items-center gap-3 shrink-0">
             <button
               type="button"
@@ -136,7 +133,6 @@ export const TestimonialsSection2: React.FC<TestimonialsSection2Props> = ({
           </div>
         </div>
 
-        {/* Phone View: 1 Card Front + Arrows */}
         <div className="md:hidden space-y-3.5">
           <AnimatePresence mode="wait">
             <motion.figure
@@ -229,7 +225,6 @@ export const TestimonialsSection2: React.FC<TestimonialsSection2Props> = ({
           </div>
         </div>
 
-        {/* Tablet & Desktop View: 2 Cards Visible + Slide With Arrows */}
         <div className="hidden md:block space-y-5">
           <AnimatePresence mode="wait">
             <motion.div
@@ -286,7 +281,6 @@ export const TestimonialsSection2: React.FC<TestimonialsSection2Props> = ({
             </motion.div>
           </AnimatePresence>
 
-          {/* Desktop Slide Dots */}
           <div className="flex items-center justify-center gap-2">
             {data.items.map((item, idx) => (
               <button

@@ -53,10 +53,9 @@ export const SolutionsSection2: React.FC<SolutionsSection2Props> = ({
 
   return (
     <section
-      id="solutions"
-      className="relative isolate overflow-hidden bg-gradient-to-br from-[#052e1a] via-[#0b4a2b] to-[#126a3c] py-10 sm:py-14 lg:py-16 text-white"
+      id="services"
+      className="relative isolate scroll-mt-24 overflow-hidden bg-gradient-to-br from-[#052e1a] via-[#0b4a2b] to-[#126a3c] py-10 sm:py-14 lg:py-16 text-white"
     >
-      {/* Background */}
       <div
         aria-hidden="true"
         className="absolute inset-0 -z-10 pointer-events-none"
@@ -97,7 +96,6 @@ export const SolutionsSection2: React.FC<SolutionsSection2Props> = ({
       </div>
 
       <div className="max-w-7xl mx-auto px-3.5 sm:px-6 lg:px-8 space-y-7 sm:space-y-9">
-        {/* Heading */}
         <motion.div
           initial={{ opacity: 0, y: 18 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -131,7 +129,6 @@ export const SolutionsSection2: React.FC<SolutionsSection2Props> = ({
           </div>
         </motion.div>
 
-        {/* Phone View: Single Card Front + Prev/Next Arrows */}
         <div className="md:hidden space-y-4">
           <div className="relative">
             <AnimatePresence mode="wait">
@@ -176,7 +173,6 @@ export const SolutionsSection2: React.FC<SolutionsSection2Props> = ({
             </AnimatePresence>
           </div>
 
-          {/* Mobile Arrow Controls + Dots */}
           <div className="flex items-center justify-between gap-3 pt-1">
             <button
               type="button"
@@ -225,7 +221,6 @@ export const SolutionsSection2: React.FC<SolutionsSection2Props> = ({
           </div>
         </div>
 
-        {/* Tablet & Desktop View: 3-3 Two Rows Grid on Desktop */}
         <div className="hidden md:grid md:grid-cols-2 lg:grid-cols-3 gap-5">
           {data.items.map((item, idx) => {
             const Icon = ICON_MAP[item.icon as keyof typeof ICON_MAP];
@@ -276,7 +271,6 @@ export const SolutionsSection2: React.FC<SolutionsSection2Props> = ({
           })}
         </div>
 
-        {/* CTA */}
         <div className="flex justify-center pt-1">
           <a
             href={data.ctaHref}
